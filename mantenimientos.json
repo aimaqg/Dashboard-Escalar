@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-02",
   "totalProgramados": 146,
   "totalHistorial": 7,
   "programados": [
@@ -1807,7 +1807,7 @@
       "Responsable": "Asistente Escalar",
       "Estado": "Pendiente",
       "Observaciones": "",
-      "Proximo_vencimiento": "2026-12-01"
+      "Proximo_vencimiento": "2027-12-01"
     },
     {
       "_copropiedad": "NOGALES",
