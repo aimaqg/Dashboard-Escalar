@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-16T14:26:09.899Z",
-  "total": 10,
+  "actualizado": "2026-12-16T14:53:58.474Z",
+  "total": 11,
   "unidades": [
     {
       "unidad": "Atalanta",
@@ -2313,6 +2313,429 @@
             5334790,
             5963711,
             5721528.6
+          ]
+        }
+      ]
+    },
+    {
+      "unidad": "Dijon",
+      "archivo": "EEFF-DIJON-2026.xls",
+      "anio": 2026,
+      "mes": "OCTUBRE",
+      "kpis": {
+        "efectivo": 12302797.76,
+        "cartera": 1234493,
+        "excedenteAcumulado": 5969457.249999997,
+        "excedenteMes": 831113.1600000013,
+        "gastoPromedioMensual": 27862563.756
+      },
+      "presupuesto": {
+        "ingresos": {
+          "ppto": 283544150,
+          "ejecutado": 284070868
+        },
+        "gastos": {
+          "ppto": 281794150,
+          "ejecutado": 278625637.56
+        }
+      },
+      "mensual": {
+        "meses": [
+          "ENERO",
+          "FEBRERO",
+          "MARZO",
+          "ABRIL",
+          "MAYO",
+          "JUNIO",
+          "JULIO",
+          "AGOSTO",
+          "SEPTIEMBRE",
+          "OCTUBRE"
+        ],
+        "ingresos": [
+          24867777,
+          25039115,
+          25753115,
+          31484515,
+          31834696,
+          31484515,
+          28395147,
+          28403996,
+          28403996,
+          28403996
+        ],
+        "gastos": [
+          27109208.31,
+          27152165,
+          28014136.62,
+          26630895.05,
+          27389899.99,
+          28022023.94,
+          28074923.2,
+          28385345.78,
+          30091066.36,
+          27755973.31
+        ]
+      },
+      "morosos": [
+        {
+          "apto": "404",
+          "nombre": "LILIANA BREITTER",
+          "valor": 1103500,
+          "cuotas": null
+        },
+        {
+          "apto": "402",
+          "nombre": "NORMAN JAIME RIOS VELASQUEZ",
+          "valor": 891028,
+          "cuotas": null
+        },
+        {
+          "apto": "804",
+          "nombre": "JORGE MARIO MUÑOZ",
+          "valor": 740100,
+          "cuotas": null
+        },
+        {
+          "apto": "702",
+          "nombre": "CARLOS BYRON HERNANDEZ CADAVID",
+          "valor": 101879,
+          "cuotas": null
+        },
+        {
+          "apto": "604",
+          "nombre": "YANNETH TANGARIFE",
+          "valor": 25960,
+          "cuotas": null
+        },
+        {
+          "apto": "504",
+          "nombre": "HILDA PALACIO",
+          "valor": 3154,
+          "cuotas": null
+        },
+        {
+          "apto": "601",
+          "nombre": "DIANA PATRICIA VELASQUEZ",
+          "valor": 11,
+          "cuotas": null
+        }
+      ],
+      "desviaciones": [
+        {
+          "rubro": "Revisor Fiscal",
+          "ppto": 3250000,
+          "ejecutado": 3250000,
+          "diferencia": 0
+        },
+        {
+          "rubro": "Vigilancia",
+          "ppto": 178262530,
+          "ejecutado": 177442921,
+          "diferencia": -819609
+        },
+        {
+          "rubro": "Servicio Aseo",
+          "ppto": 33342750,
+          "ejecutado": 33402460,
+          "diferencia": 59710
+        },
+        {
+          "rubro": "Acueducto Y Saneamiento",
+          "ppto": 750000,
+          "ejecutado": 1099345,
+          "diferencia": 349345
+        },
+        {
+          "rubro": "Energia Electrica",
+          "ppto": 9890000,
+          "ejecutado": 8027070,
+          "diferencia": -1862930
+        },
+        {
+          "rubro": "Telefonia Movil",
+          "ppto": 450000,
+          "ejecutado": 449000,
+          "diferencia": -1000
+        },
+        {
+          "rubro": "Tasa De Serguridad Y Cinvivencia",
+          "ppto": 655000,
+          "ejecutado": 729000,
+          "diferencia": 74000
+        },
+        {
+          "rubro": "Serv. Administracion",
+          "ppto": 16300000,
+          "ejecutado": 16300000,
+          "diferencia": 0
+        },
+        {
+          "rubro": "Contabilidad",
+          "ppto": 5300000,
+          "ejecutado": 5300000,
+          "diferencia": 0
+        },
+        {
+          "rubro": "Facturacion",
+          "ppto": 601500,
+          "ejecutado": 612340,
+          "diferencia": 10840
+        },
+        {
+          "rubro": "Fumigacion",
+          "ppto": 865000,
+          "ejecutado": 986000,
+          "diferencia": 121000
+        },
+        {
+          "rubro": "Prados Y Jardines",
+          "ppto": 1750000,
+          "ejecutado": 1207000,
+          "diferencia": -543000
+        },
+        {
+          "rubro": "Mtto Zonas Comunes",
+          "ppto": 3000000,
+          "ejecutado": 2652446,
+          "diferencia": -347554
+        },
+        {
+          "rubro": "Mtto Puertas",
+          "ppto": 670000,
+          "ejecutado": 665000,
+          "diferencia": -5000
+        },
+        {
+          "rubro": "Mtto Resortes Puertas",
+          "ppto": 380000,
+          "ejecutado": 0,
+          "diferencia": -380000
+        },
+        {
+          "rubro": "Mtto Bombas",
+          "ppto": 1850000,
+          "ejecutado": 1972460,
+          "diferencia": 122460
+        },
+        {
+          "rubro": "Mtto Correctivo Bombas",
+          "ppto": 800000,
+          "ejecutado": 0,
+          "diferencia": -800000
+        },
+        {
+          "rubro": "Mtto Tanques",
+          "ppto": 1300000,
+          "ejecutado": 669634,
+          "diferencia": -630366
+        },
+        {
+          "rubro": "Mtto Ascensor",
+          "ppto": 15620000,
+          "ejecutado": 15709227,
+          "diferencia": 89227
+        },
+        {
+          "rubro": "Mtto Electrico",
+          "ppto": 300000,
+          "ejecutado": 914998,
+          "diferencia": 614998
+        },
+        {
+          "rubro": "Mtto Citofonos",
+          "ppto": 300000,
+          "ejecutado": 0,
+          "diferencia": -300000
+        },
+        {
+          "rubro": "Mtto Gimnasio",
+          "ppto": 500000,
+          "ejecutado": 415000,
+          "diferencia": -85000
+        },
+        {
+          "rubro": "Recarga Extintores",
+          "ppto": 200000,
+          "ejecutado": 240511,
+          "diferencia": 40511
+        },
+        {
+          "rubro": "Implementos De Aseo/Cafet",
+          "ppto": 1650000,
+          "ejecutado": 1644594,
+          "diferencia": -5406
+        },
+        {
+          "rubro": "Papeleria - Fotocopias",
+          "ppto": 200000,
+          "ejecutado": 243493,
+          "diferencia": 43493
+        },
+        {
+          "rubro": "Gastos De Asamblea",
+          "ppto": 0,
+          "ejecutado": 239250,
+          "diferencia": 239250
+        },
+        {
+          "rubro": "Dotacion Y Herram. Menores",
+          "ppto": 200000,
+          "ejecutado": 464933,
+          "diferencia": 264933
+        },
+        {
+          "rubro": "Eventos - Navidad-Decoracion",
+          "ppto": 1600000,
+          "ejecutado": 401000,
+          "diferencia": -1199000
+        },
+        {
+          "rubro": "Costos Y Gastos Ejercicios Ant",
+          "ppto": 0,
+          "ejecutado": 137200,
+          "diferencia": 137200
+        },
+        {
+          "rubro": "Bancarios Y Ajuste Al Peso",
+          "ppto": 750000,
+          "ejecutado": 643385.56,
+          "diferencia": -106614.43999999994
+        },
+        {
+          "rubro": "Fondo De Reserva 1%",
+          "ppto": 2807370,
+          "ejecutado": 2807370,
+          "diferencia": 0
+        }
+      ],
+      "composicion": [
+        {
+          "categoria": "Vigilancia",
+          "valor": 177442921
+        },
+        {
+          "categoria": "Servicio Aseo",
+          "valor": 33402460
+        },
+        {
+          "categoria": "Serv. Administracion",
+          "valor": 16300000
+        },
+        {
+          "categoria": "Mtto Ascensor",
+          "valor": 15709227
+        },
+        {
+          "categoria": "Energia Electrica",
+          "valor": 8027070
+        },
+        {
+          "categoria": "Contabilidad",
+          "valor": 5300000
+        },
+        {
+          "categoria": "Otros Rubros",
+          "valor": 22443959.560000002
+        }
+      ],
+      "ingresosDetalle": [
+        {
+          "rubro": "Cuotas De Administracion",
+          "ppto": 276364150,
+          "ejecutado": 276638180,
+          "diferencia": 274030
+        },
+        {
+          "rubro": "Descuentos Comerciales",
+          "ppto": 4800000,
+          "ejecutado": 5052688,
+          "diferencia": 252688
+        },
+        {
+          "rubro": "Retorno De Inversion(saldo)",
+          "ppto": 2380000,
+          "ejecutado": 2380000,
+          "diferencia": 0
+        },
+        {
+          "rubro": "Intereses Por Mora",
+          "ppto": 0,
+          "ejecutado": 313826,
+          "diferencia": 313826
+        },
+        {
+          "rubro": "Rendimientos Financieros",
+          "ppto": 0,
+          "ejecutado": 6390.809999999962,
+          "diferencia": 6390.809999999962
+        },
+        {
+          "rubro": "Espacio -public. En Cartelera",
+          "ppto": 0,
+          "ejecutado": 54000,
+          "diferencia": 54000
+        },
+        {
+          "rubro": "Aprovechamientos",
+          "ppto": 0,
+          "ejecutado": 150010,
+          "diferencia": 150010
+        }
+      ],
+      "servicios": [
+        {
+          "nombre": "Acueducto Y Saneamiento",
+          "meses": [
+            "ENERO",
+            "FEBRERO",
+            "MARZO",
+            "ABRIL",
+            "MAYO",
+            "JUNIO",
+            "JULIO",
+            "AGOSTO",
+            "SEPTIEMBRE",
+            "OCTUBRE"
+          ],
+          "valores": [
+            23281,
+            102036,
+            23282,
+            23281,
+            24057,
+            24057,
+            105411,
+            471507,
+            144524,
+            157909
+          ]
+        },
+        {
+          "nombre": "Energia Electrica",
+          "meses": [
+            "ENERO",
+            "FEBRERO",
+            "MARZO",
+            "ABRIL",
+            "MAYO",
+            "JUNIO",
+            "JULIO",
+            "AGOSTO",
+            "SEPTIEMBRE",
+            "OCTUBRE"
+          ],
+          "valores": [
+            755700,
+            775889,
+            715854,
+            771642,
+            744209,
+            745506,
+            826665,
+            863120,
+            853058,
+            975427
           ]
         }
       ]
