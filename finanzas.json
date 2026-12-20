@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-20T10:39:40.677Z",
-  "total": 10,
+  "actualizado": "2026-12-20T15:50:26.656Z",
+  "total": 11,
   "unidades": [
     {
       "unidad": "Atalanta",
@@ -3887,6 +3887,492 @@
             12217499,
             14520340,
             11233008
+          ]
+        }
+      ]
+    },
+    {
+      "unidad": "Martinique",
+      "archivo": "EEFF-MARTINIQUE-2026.xls",
+      "anio": 2026,
+      "mes": "OCTUBRE",
+      "kpis": {
+        "efectivo": 25615343.65,
+        "cartera": 35629287,
+        "excedenteAcumulado": -2337179.8100000024,
+        "excedenteMes": 1269537.289999999,
+        "gastoPromedioMensual": 42040388.43
+      },
+      "presupuesto": {
+        "ingresos": {
+          "ppto": 421883060,
+          "ejecutado": 418066704.49
+        },
+        "gastos": {
+          "ppto": 421883060,
+          "ejecutado": 420403884.3
+        }
+      },
+      "mensual": {
+        "meses": [
+          "ENERO",
+          "FEBRERO",
+          "MARZO",
+          "ABRIL",
+          "MAYO",
+          "JUNIO",
+          "JULIO",
+          "AGOSTO",
+          "SEPTIEMBRE",
+          "OCTUBRE"
+        ],
+        "ingresos": [
+          44568528.47,
+          44783045.5,
+          35032559.95,
+          41468502.81,
+          41579031.2,
+          42096796.98,
+          41649971.6,
+          43195787.54,
+          41834092,
+          41858388.44
+        ],
+        "gastos": [
+          47348038.47,
+          50240078.07,
+          41891099.74,
+          40102133.21,
+          48225976.9,
+          40955137.12,
+          29987746.09,
+          43596772.14,
+          37468051.41,
+          40588851.15
+        ]
+      },
+      "morosos": [
+        {
+          "apto": "1101",
+          "nombre": "TRANSPORTE Y TURISMO 1A SAS",
+          "valor": 12473186,
+          "cuotas": 16.3
+        },
+        {
+          "apto": "706",
+          "nombre": "JENNY CAROLINA RODAS LONDOÑO",
+          "valor": 9335692,
+          "cuotas": 10.9
+        },
+        {
+          "apto": "1206",
+          "nombre": "JAIME ALONSO AMAYA JARAMILLO",
+          "valor": 2858948,
+          "cuotas": 3.5
+        },
+        {
+          "apto": "506",
+          "nombre": "CHRISTIAN ANDES HERNANDEZ",
+          "valor": 2656628,
+          "cuotas": 3.4
+        },
+        {
+          "apto": "901",
+          "nombre": "JUAN CARLOS DE LA HOZ CARCAMO",
+          "valor": 2104391,
+          "cuotas": 3.3
+        },
+        {
+          "apto": "1001",
+          "nombre": "JUAN ENRIQUE SOLIS PLATA",
+          "valor": 1638463,
+          "cuotas": 2.4
+        },
+        {
+          "apto": "703",
+          "nombre": "GLORIA INES BERRIO VELASQUEZ",
+          "valor": 1533027,
+          "cuotas": 2
+        },
+        {
+          "apto": "1102",
+          "nombre": "JORGE MARIO CORREA NANCLARES",
+          "valor": 1233553,
+          "cuotas": 2
+        },
+        {
+          "apto": "806",
+          "nombre": "CLAUDIA YOHANA MURILLO COLORADO",
+          "valor": 856276,
+          "cuotas": 1
+        },
+        {
+          "apto": "701",
+          "nombre": "SEBASTIAN BERMUDEZ LOPERA",
+          "valor": 687500,
+          "cuotas": 1
+        },
+        {
+          "apto": "1208",
+          "nombre": "CONSP/U - CONTRUCTORA PYU",
+          "valor": 428145,
+          "cuotas": null
+        },
+        {
+          "apto": "1207",
+          "nombre": "CONSAP-CONSTRUCTORA PHI",
+          "valor": 52907,
+          "cuotas": null
+        },
+        {
+          "apto": "302",
+          "nombre": "ANA CAROLINA ECHAVARRIA QUINTERO",
+          "valor": 13221,
+          "cuotas": 0
+        }
+      ],
+      "desviaciones": [
+        {
+          "rubro": "Vigilancia",
+          "ppto": 196370000,
+          "ejecutado": 177810054,
+          "diferencia": -18559946
+        },
+        {
+          "rubro": "Aseo",
+          "ppto": 44700000,
+          "ejecutado": 53491056,
+          "diferencia": 8791056
+        },
+        {
+          "rubro": "Administración-Contabilidad- Facturacion",
+          "ppto": 33726000,
+          "ejecutado": 33726035,
+          "diferencia": 35
+        },
+        {
+          "rubro": "Seguro Todo Riesgo 100%",
+          "ppto": 21000000,
+          "ejecutado": 20301376,
+          "diferencia": -698624
+        },
+        {
+          "rubro": "Acueducto Y Alcantarillado",
+          "ppto": 950000,
+          "ejecutado": 1184196,
+          "diferencia": 234196
+        },
+        {
+          "rubro": "Energía Electrica Y Enviaseo",
+          "ppto": 46000000,
+          "ejecutado": 31089538,
+          "diferencia": -14910462
+        },
+        {
+          "rubro": "Tasa De Seguridad Y Convivencia",
+          "ppto": 2700000,
+          "ejecutado": 3254398,
+          "diferencia": 554398
+        },
+        {
+          "rubro": "Jardineria",
+          "ppto": 8000000,
+          "ejecutado": 9976800,
+          "diferencia": 1976800
+        },
+        {
+          "rubro": "Zona Humeda (piscinas)",
+          "ppto": 6800000,
+          "ejecutado": 10929800,
+          "diferencia": 4129800
+        },
+        {
+          "rubro": "Gimnasio",
+          "ppto": 1500000,
+          "ejecutado": 993000,
+          "diferencia": -507000
+        },
+        {
+          "rubro": "Zona Comun",
+          "ppto": 10500000,
+          "ejecutado": 19155694,
+          "diferencia": 8655694
+        },
+        {
+          "rubro": "Coworking",
+          "ppto": 250000,
+          "ejecutado": 0,
+          "diferencia": -250000
+        },
+        {
+          "rubro": "Puertas Eléctricas",
+          "ppto": 1100000,
+          "ejecutado": 1460000,
+          "diferencia": 360000
+        },
+        {
+          "rubro": "Sistema Hidroneumatico",
+          "ppto": 4500000,
+          "ejecutado": 5706445,
+          "diferencia": 1206445
+        },
+        {
+          "rubro": "Lavado Tanques",
+          "ppto": 1440000,
+          "ejecutado": 2203976,
+          "diferencia": 763976
+        },
+        {
+          "rubro": "Ascensores",
+          "ppto": 15250000,
+          "ejecutado": 15307043,
+          "diferencia": 57043
+        },
+        {
+          "rubro": "Red De Incendio, Recarga De Extintores Y Lamparas De Emergencia.",
+          "ppto": 10000000,
+          "ejecutado": 8792916,
+          "diferencia": -1207084
+        },
+        {
+          "rubro": "C.c.tv",
+          "ppto": 1450000,
+          "ejecutado": 673778,
+          "diferencia": -776222
+        },
+        {
+          "rubro": "Dotación Y Herramientas Menores",
+          "ppto": 0,
+          "ejecutado": 636175,
+          "diferencia": 636175
+        },
+        {
+          "rubro": "Implementos De Aseo Y Cafeteria",
+          "ppto": 4650000,
+          "ejecutado": 5631697,
+          "diferencia": 981697
+        },
+        {
+          "rubro": "Fumigación",
+          "ppto": 1400000,
+          "ejecutado": 1617600,
+          "diferencia": 217600
+        },
+        {
+          "rubro": "Papelería Y Fotocopias",
+          "ppto": 250000,
+          "ejecutado": 353894,
+          "diferencia": 103894
+        },
+        {
+          "rubro": "Taxis - Buses Y Parqueaderos",
+          "ppto": 0,
+          "ejecutado": 45300,
+          "diferencia": 45300
+        },
+        {
+          "rubro": "Arreglos Navideños-Eventos",
+          "ppto": 1000000,
+          "ejecutado": 1710100,
+          "diferencia": 710100
+        },
+        {
+          "rubro": "Gastos Bancarios Y Ajuste Al Peso",
+          "ppto": 870000,
+          "ejecutado": 778849.3,
+          "diferencia": -91150.69999999995
+        },
+        {
+          "rubro": "Gastos Asambleas",
+          "ppto": 850000,
+          "ejecutado": 1097000,
+          "diferencia": 247000
+        },
+        {
+          "rubro": "Imprevistos-Ajuste Al Peso-Pmirs/Sgsst/Habeas Data",
+          "ppto": 1000000,
+          "ejecutado": 3873801,
+          "diferencia": 2873801
+        },
+        {
+          "rubro": "Cts Y Gtos De Ejercicios Ant",
+          "ppto": 0,
+          "ejecutado": 792981,
+          "diferencia": 792981
+        },
+        {
+          "rubro": "Deducible Por Reclamacion Aseguradora",
+          "ppto": 0,
+          "ejecutado": 2299548,
+          "diferencia": 2299548
+        },
+        {
+          "rubro": "Fondo De Imprevistos 1% Ley 675",
+          "ppto": 4177060,
+          "ejecutado": 4177060,
+          "diferencia": 0
+        }
+      ],
+      "composicion": [
+        {
+          "categoria": "Vigilancia",
+          "valor": 177810054
+        },
+        {
+          "categoria": "Aseo",
+          "valor": 53491056
+        },
+        {
+          "categoria": "Administración-Contabilidad- Facturacion",
+          "valor": 33726035
+        },
+        {
+          "categoria": "Energía Electrica Y Enviaseo",
+          "valor": 31089538
+        },
+        {
+          "categoria": "Seguro Todo Riesgo 100%",
+          "valor": 20301376
+        },
+        {
+          "categoria": "Zona Comun",
+          "valor": 19155694
+        },
+        {
+          "categoria": "Otros Rubros",
+          "valor": 84830131.30000001
+        }
+      ],
+      "ingresosDetalle": [
+        {
+          "rubro": "Administración",
+          "ppto": 410553060,
+          "ejecutado": 409442400,
+          "diferencia": -1110660
+        },
+        {
+          "rubro": "Apropiacion Excedentes 2025",
+          "ppto": 1330000,
+          "ejecutado": 1381640,
+          "diferencia": 51640
+        },
+        {
+          "rubro": "Por Mora",
+          "ppto": 0,
+          "ejecutado": 5235797,
+          "diferencia": 5235797
+        },
+        {
+          "rubro": "Rendimientos Financieros",
+          "ppto": 0,
+          "ejecutado": 79770.48999999999,
+          "diferencia": 79770.48999999999
+        },
+        {
+          "rubro": "Sancion X Convivencia",
+          "ppto": 0,
+          "ejecutado": 350181,
+          "diferencia": 350181
+        },
+        {
+          "rubro": "Zona Comun",
+          "ppto": 0,
+          "ejecutado": 60000,
+          "diferencia": 60000
+        },
+        {
+          "rubro": "Reintegro De Ctos Y Gtos(dcto-Vigilancia)",
+          "ppto": 10000000,
+          "ejecutado": 1516915,
+          "diferencia": -8483085
+        },
+        {
+          "rubro": "Aprovechamientos",
+          "ppto": 0,
+          "ejecutado": 1,
+          "diferencia": 1
+        }
+      ],
+      "servicios": [
+        {
+          "nombre": "Acueducto Y Alcantarillado",
+          "meses": [
+            "ENERO",
+            "FEBRERO",
+            "MARZO",
+            "ABRIL",
+            "MAYO",
+            "JUNIO",
+            "JULIO",
+            "AGOSTO",
+            "SEPTIEMBRE",
+            "OCTUBRE"
+          ],
+          "valores": [
+            114314,
+            114314,
+            120527,
+            115364,
+            119358,
+            119539,
+            119810,
+            118747,
+            119104,
+            123119
+          ]
+        },
+        {
+          "nombre": "Energía Electrica Y Enviaseo",
+          "meses": [
+            "ENERO",
+            "FEBRERO",
+            "MARZO",
+            "ABRIL",
+            "MAYO",
+            "JUNIO",
+            "JULIO",
+            "AGOSTO",
+            "SEPTIEMBRE",
+            "OCTUBRE"
+          ],
+          "valores": [
+            3717541,
+            3253673,
+            2589061,
+            2868787,
+            2868515,
+            2805648,
+            2714921,
+            3968411,
+            3845406,
+            2457575
+          ]
+        },
+        {
+          "nombre": "Tasa De Seguridad Y Convivencia",
+          "meses": [
+            "ENERO",
+            "FEBRERO",
+            "MARZO",
+            "ABRIL",
+            "MAYO",
+            "JUNIO",
+            "JULIO",
+            "AGOSTO",
+            "SEPTIEMBRE",
+            "OCTUBRE"
+          ],
+          "valores": [
+            0,
+            0,
+            1110000,
+            0,
+            987000,
+            0,
+            0,
+            0,
+            1157398,
+            0
           ]
         }
       ]
