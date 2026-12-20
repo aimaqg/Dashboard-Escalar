@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T19:39:41.293Z",
+  "actualizado": "2026-12-20T22:50:32.437Z",
   "total": 690,
   "datos": [
     {
@@ -8489,7 +8489,7 @@
       "ID_Registro": 500,
       "ID_Tarea": "wll1ERn0B0eATSWsGGX0aWUAO-7r",
       "Titulo_Tarea": "Verificar Mantenimiento de Monitor de Porteria Presenta Fallas",
-      "Descripcion": "29/05/2026 Se compra nuevo monitor",
+      "Descripcion": "",
       "Asignado_Nombre": "Andres Ramirez",
       "Asignado_email": "coordinador@escalarsas.com",
       "Fecha_Creacion": "2026-05-29",
