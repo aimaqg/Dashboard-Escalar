@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T04:25:35.838Z",
+  "actualizado": "2026-12-22T11:58:57.532Z",
   "total": 690,
   "datos": [
     {
@@ -8421,7 +8421,7 @@
       "ID_Registro": 496,
       "ID_Tarea": "NDhA_63Qm0C-4DcoC-ULqmUANd85",
       "Titulo_Tarea": "Revisar Posibilidad De Instalacion de tele ducha En Turco De OZ ",
-      "Descripcion": "09/06/2026 El Consejo no autoriza por el momento esta intervencion, se estara revisando.",
+      "Descripcion": "",
       "Asignado_Nombre": "Andres Ramirez",
       "Asignado_email": "coordinador@escalarsas.com",
       "Fecha_Creacion": "2026-05-13",
@@ -8455,7 +8455,7 @@
       "ID_Registro": 498,
       "ID_Tarea": "oHhpBx6DvkWWw-gOMkxutWUANM_1",
       "Titulo_Tarea": "Boletín trimestral con imágenes resumido para que quede en una sola hoja ",
-      "Descripcion": "",
+      "Descripcion": "en la carpeta de fotos está la carpeta renombrada con las fotos y su respectiva descripción",
       "Asignado_Nombre": "Sara Silva;Maria Isabel Zuleta",
       "Asignado_email": "asistentedos@escalarsas.com;asistenteuno@escalarsas.com",
       "Fecha_Creacion": "2026-05-13",
@@ -8489,7 +8489,7 @@
       "ID_Registro": 500,
       "ID_Tarea": "wll1ERn0B0eATSWsGGX0aWUAO-7r",
       "Titulo_Tarea": "Verificar Mantenimiento de Monitor de Porteria Presenta Fallas",
-      "Descripcion": "29/05/2026 Se compra nuevo monitor",
+      "Descripcion": "",
       "Asignado_Nombre": "Andres Ramirez",
       "Asignado_email": "coordinador@escalarsas.com",
       "Fecha_Creacion": "2026-05-29",
