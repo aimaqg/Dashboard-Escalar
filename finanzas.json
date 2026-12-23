@@ -1,27 +1,27 @@
 {
-  "actualizado": "2026-12-23T10:57:02.943Z",
-  "total": 11,
+  "actualizado": "2026-12-23T17:47:08.806Z",
+  "total": 12,
   "unidades": [
     {
       "unidad": "Atalanta",
       "archivo": "EEFF-ATALANTA-2026.xlsx",
       "anio": 2026,
-      "mes": "OCTUBRE",
+      "mes": "NOVIEMBRE",
       "kpis": {
-        "efectivo": 31112134,
-        "cartera": 2514799,
-        "excedenteAcumulado": 15008862,
-        "excedenteMes": 4437157,
-        "gastoPromedioMensual": 60817799.4
+        "efectivo": 67074796,
+        "cartera": 7492449,
+        "excedenteAcumulado": 15964073,
+        "excedenteMes": 955211,
+        "gastoPromedioMensual": 60763845.18181818
       },
       "presupuesto": {
         "ingresos": {
-          "ppto": 597685800,
-          "ejecutado": 623186856
+          "ppto": 657454380,
+          "ejecutado": 684366370
         },
         "gastos": {
-          "ppto": 597685800,
-          "ejecutado": 608177994
+          "ppto": 657454380,
+          "ejecutado": 668402297
         }
       },
       "mensual": {
@@ -35,7 +35,8 @@
           "JULIO",
           "AGOSTO",
           "SEPTIEMBRE",
-          "OCTUBRE"
+          "OCTUBRE",
+          "NOVIEMBRE"
         ],
         "ingresos": [
           65138640,
@@ -47,7 +48,8 @@
           61676155,
           61040982,
           60849756,
-          61303082
+          61303082,
+          61179514
         ],
         "gastos": [
           55578797,
@@ -59,7 +61,8 @@
           58379896,
           59226891,
           64288518,
-          56865925
+          56865925,
+          60224303
         ],
         "excedenteMes": [
           9559843,
@@ -71,392 +74,393 @@
           3296259,
           1814091,
           -3438762,
-          4437157
+          4437157,
+          955211
         ]
       },
       "morosos": [
         {
-          "apto": "1601",
-          "nombre": "DIEGO ARMANDO",
-          "valor": 441489,
-          "cuotas": null
-        },
-        {
-          "apto": "307",
-          "nombre": "CRISTIAN HOLGUIN -",
-          "valor": 430290,
-          "cuotas": null
-        },
-        {
           "apto": "2002",
           "nombre": "SUSANA CUARTAS",
-          "valor": 430290,
+          "valor": 869616,
           "cuotas": null
         },
         {
           "apto": "1608",
           "nombre": "CINDY YURANY TORRES",
-          "valor": 424310,
-          "cuotas": null
-        },
-        {
-          "apto": "1701",
-          "nombre": "JEAN PIERRE",
-          "valor": 424310,
-          "cuotas": null
-        },
-        {
-          "apto": "802",
-          "nombre": "María del Pilar",
-          "valor": 418340,
-          "cuotas": null
-        },
-        {
-          "apto": "1506",
-          "nombre": "ISAIAS VELEZ",
-          "valor": 418340,
-          "cuotas": null
-        },
-        {
-          "apto": "1602",
-          "nombre": "LUZ MARINA",
-          "valor": 414805,
+          "valor": 857531,
           "cuotas": null
         },
         {
           "apto": "1405",
           "nombre": "DUBER MARY BARON",
-          "valor": 396868,
-          "cuotas": null
-        },
-        {
-          "apto": "602",
-          "nombre": "HORACIO DE JESUS",
-          "valor": 185311,
+          "valor": 799632,
           "cuotas": null
         },
         {
           "apto": "506",
           "nombre": "RAMIRO ADOLFO",
-          "valor": 27000,
+          "valor": 439927,
           "cuotas": null
         },
         {
-          "apto": "1207",
-          "nombre": "MARIBEL POSADA",
-          "valor": 9611,
+          "apto": "1907",
+          "nombre": "SANTIAGO HURTADO",
+          "valor": 436270,
+          "cuotas": null
+        },
+        {
+          "apto": "1701",
+          "nombre": "JEAN PIERRE",
+          "valor": 434310,
+          "cuotas": null
+        },
+        {
+          "apto": "1508",
+          "nombre": "NICOLAS ESTRADA",
+          "valor": 424310,
           "cuotas": null
         },
         {
           "apto": "1806",
           "nombre": "BIBIANA ZULUAGA",
-          "valor": 8742,
+          "valor": 421286,
           "cuotas": null
         },
         {
-          "apto": "1501",
-          "nombre": "KELY PAOLA ALVAREZ",
-          "valor": 360,
+          "apto": "1204",
+          "nombre": "LAURA KATERIN",
+          "valor": 412360,
           "cuotas": null
         },
         {
-          "apto": "1101",
-          "nombre": "BIBIANA OMAIRA",
-          "valor": 200,
+          "apto": "1602",
+          "nombre": "LUZ MARINA",
+          "valor": 411856,
           "cuotas": null
         },
         {
-          "apto": "1704",
-          "nombre": "LUIS ENRIQUE",
-          "valor": 1,
+          "apto": "603",
+          "nombre": "MARTHA CECILIA",
+          "valor": 406390,
+          "cuotas": null
+        },
+        {
+          "apto": "1005",
+          "nombre": "JESSICA CORREA",
+          "valor": 406390,
+          "cuotas": null
+        },
+        {
+          "apto": "405",
+          "nombre": "JUAN DAVID TORO",
+          "valor": 394430,
+          "cuotas": null
+        },
+        {
+          "apto": "1504",
+          "nombre": "DAVID FERNANDO",
+          "valor": 394430,
+          "cuotas": null
+        },
+        {
+          "apto": "1705",
+          "nombre": "JUAN CARLOS GALLEGO",
+          "valor": 383681,
+          "cuotas": null
+        },
+        {
+          "apto": "1003",
+          "nombre": "CARLOS DAVID RUIZ",
+          "valor": 30,
           "cuotas": null
         }
       ],
       "desviaciones": [
         {
           "rubro": "Vigilancia",
-          "ppto": 178272000,
+          "ppto": 196099200,
           "pptoAnual": 213926400,
-          "ejecutado": 177915315,
-          "diferencia": -356685
+          "ejecutado": 196293002,
+          "diferencia": 193802
         },
         {
           "rubro": "Aseo",
-          "ppto": 106423000,
+          "ppto": 117065300,
           "pptoAnual": 127707600,
-          "ejecutado": 106562167,
-          "diferencia": 139167
+          "ejecutado": 117243826,
+          "diferencia": 178526
         },
         {
           "rubro": "Poliza De Seguros",
-          "ppto": 34000000,
+          "ppto": 37400000,
           "pptoAnual": 40800000,
-          "ejecutado": 27955380,
-          "diferencia": -6044620
+          "ejecutado": 31560558,
+          "diferencia": -5839442
         },
         {
           "rubro": "Administración",
-          "ppto": 31588000,
+          "ppto": 34746800,
           "pptoAnual": 37905600,
-          "ejecutado": 31588000,
+          "ejecutado": 34746800,
           "diferencia": 0
         },
         {
           "rubro": "Facturacion",
-          "ppto": 2450000,
+          "ppto": 2695000,
           "pptoAnual": 2940000,
-          "ejecutado": 2433600,
-          "diferencia": -16400
+          "ejecutado": 2676960,
+          "diferencia": -18040
         },
         {
           "rubro": "Informacion Exogena",
-          "ppto": 400000,
+          "ppto": 440000,
           "pptoAnual": 480000,
           "ejecutado": 480000,
-          "diferencia": 80000
+          "diferencia": 40000
         },
         {
           "rubro": "Contabilidad",
-          "ppto": 8100000,
+          "ppto": 8910000,
           "pptoAnual": 9720000,
-          "ejecutado": 8100000,
+          "ejecutado": 8910000,
           "diferencia": 0
         },
         {
           "rubro": "Sg-Sst/Habeas Data",
-          "ppto": 1460000,
+          "ppto": 1606000,
           "pptoAnual": 1752000,
           "ejecutado": 1067500,
-          "diferencia": -392500
+          "diferencia": -538500
         },
         {
           "rubro": "Acueducto",
-          "ppto": 7100000,
+          "ppto": 7810000,
           "pptoAnual": 8520000,
-          "ejecutado": 12997673,
-          "diferencia": 5897673
+          "ejecutado": 13503575,
+          "diferencia": 5693575
         },
         {
           "rubro": "Energia Eléctrica",
-          "ppto": 68000000,
+          "ppto": 74800000,
           "pptoAnual": 81600000,
-          "ejecutado": 59737619,
-          "diferencia": -8262381
+          "ejecutado": 65599802,
+          "diferencia": -9200198
         },
         {
           "rubro": "Impuesto A La Seguridad",
-          "ppto": 3100000,
+          "ppto": 3410000,
           "pptoAnual": 3720000,
           "ejecutado": 1674600,
-          "diferencia": -1425400
+          "diferencia": -1735400
         },
         {
           "rubro": "Teléfono - Internet",
-          "ppto": 480000,
+          "ppto": 528000,
           "pptoAnual": 576000,
-          "ejecutado": 445429,
-          "diferencia": -34571
+          "ejecutado": 535229,
+          "diferencia": 7229
         },
         {
           "rubro": "Mantto. Zonas Comunes",
-          "ppto": 20000000,
+          "ppto": 22000000,
           "pptoAnual": 24000000,
-          "ejecutado": 25980612,
-          "diferencia": 5980612
+          "ejecutado": 27212612,
+          "diferencia": 5212612
         },
         {
           "rubro": "Mantenimiento Jardin",
-          "ppto": 3500000,
+          "ppto": 3850000,
           "pptoAnual": 4200000,
-          "ejecutado": 2232000,
-          "diferencia": -1268000
+          "ejecutado": 2844000,
+          "diferencia": -1006000
         },
         {
           "rubro": "Mantto Zona Humeda",
-          "ppto": 7500000,
+          "ppto": 8250000,
           "pptoAnual": 9000000,
-          "ejecutado": 8189201,
-          "diferencia": 689201
+          "ejecutado": 8384201,
+          "diferencia": 134201
         },
         {
           "rubro": "Mantto Puertas",
-          "ppto": 600000,
+          "ppto": 660000,
           "pptoAnual": 720000,
           "ejecutado": 530000,
-          "diferencia": -70000
+          "diferencia": -130000
         },
         {
           "rubro": "Mantto Ascensores",
-          "ppto": 75715000,
+          "ppto": 83286500,
           "pptoAnual": 90858000,
-          "ejecutado": 76292234,
-          "diferencia": 577234
+          "ejecutado": 83863701,
+          "diferencia": 577201
         },
         {
           "rubro": "Mantto Electrico",
-          "ppto": 880000,
+          "ppto": 968000,
           "pptoAnual": 1056000,
           "ejecutado": 1322934,
-          "diferencia": 442934
+          "diferencia": 354934
         },
         {
           "rubro": "Mantto. Bombas Y Tanques",
-          "ppto": 8100000,
+          "ppto": 8910000,
           "pptoAnual": 9720000,
-          "ejecutado": 12690654,
-          "diferencia": 4590654
+          "ejecutado": 13485571,
+          "diferencia": 4575571
         },
         {
           "rubro": "Mantto Gimnasio",
-          "ppto": 1500000,
+          "ppto": 1650000,
           "pptoAnual": 1800000,
-          "ejecutado": 1083100,
-          "diferencia": -416900
+          "ejecutado": 1278100,
+          "diferencia": -371900
         },
         {
           "rubro": "Mantto R.c.i.",
-          "ppto": 4100000,
+          "ppto": 4510000,
           "pptoAnual": 4920000,
-          "ejecutado": 4363999,
-          "diferencia": 263999
+          "ejecutado": 4798301,
+          "diferencia": 288301
         },
         {
           "rubro": "Fumigacion",
-          "ppto": 2587800,
+          "ppto": 2846580,
           "pptoAnual": 3105360,
           "ejecutado": 3172600,
-          "diferencia": 584800
+          "diferencia": 326020
         },
         {
           "rubro": "Recarga Extintores",
-          "ppto": 800000,
+          "ppto": 880000,
           "pptoAnual": 960000,
           "ejecutado": 1541985,
-          "diferencia": 741985
+          "diferencia": 661985
         },
         {
           "rubro": "Provision Fachada",
-          "ppto": 10000000,
+          "ppto": 11000000,
           "pptoAnual": 12000000,
-          "ejecutado": 10000000,
+          "ejecutado": 11000000,
           "diferencia": 0
         },
         {
           "rubro": "Gap Ppto Asamblea",
-          "ppto": 2500000,
+          "ppto": 2750000,
           "pptoAnual": 3000000,
-          "ejecutado": 2500000,
+          "ejecutado": 2750000,
           "diferencia": 0
         },
         {
           "rubro": "Elementos Aseo Y Cafeteria",
-          "ppto": 6100000,
+          "ppto": 6710000,
           "pptoAnual": 7320000,
-          "ejecutado": 5618756,
-          "diferencia": -481244
+          "ejecutado": 6434743,
+          "diferencia": -275257
         },
         {
           "rubro": "Papelerìa Y Fotocopias",
-          "ppto": 750000,
+          "ppto": 825000,
           "pptoAnual": 900000,
-          "ejecutado": 711052,
-          "diferencia": -38948
+          "ejecutado": 741009,
+          "diferencia": -83991
         },
         {
           "rubro": "Logistica Asamblea",
-          "ppto": 2100000,
+          "ppto": 2310000,
           "pptoAnual": 2520000,
           "ejecutado": 2547226,
-          "diferencia": 447226
+          "diferencia": 237226
         },
         {
           "rubro": "Eventos Soc Atenciones- Decoracion",
-          "ppto": 1500000,
+          "ppto": 1650000,
           "pptoAnual": 1800000,
           "ejecutado": 2013720,
-          "diferencia": 513720
+          "diferencia": 363720
         },
         {
           "rubro": "Diversos - Otros",
           "ppto": 0,
           "pptoAnual": 0,
-          "ejecutado": 8642310,
-          "diferencia": 8642310
+          "ejecutado": 11631095,
+          "diferencia": 11631095
         },
         {
           "rubro": "Bancarios",
-          "ppto": 1800000,
+          "ppto": 1980000,
           "pptoAnual": 2160000,
-          "ejecutado": 1508328,
-          "diferencia": -291672
+          "ejecutado": 1650647,
+          "diferencia": -329353
         },
         {
           "rubro": "Fondo De Imprevistos Ley 675",
-          "ppto": 6280000,
+          "ppto": 6908000,
           "pptoAnual": 7536000,
-          "ejecutado": 6280000,
+          "ejecutado": 6908000,
           "diferencia": 0
         }
       ],
       "composicion": [
         {
           "categoria": "Gastos De Personal",
-          "valor": 284477482
+          "valor": 313536828
         },
         {
           "categoria": "Seguro",
-          "valor": 27955380
+          "valor": 31560558
         },
         {
           "categoria": "Gastos Administrativos",
-          "valor": 43669100
+          "valor": 47881260
         },
         {
           "categoria": "Servicios Publicos",
-          "valor": 74855321
+          "valor": 81313206
         },
         {
           "categoria": "Mantenimientos Y Reparaciones",
-          "valor": 149899319
+          "valor": 162184005
         },
         {
           "categoria": "Otros Gastos Diversos",
-          "valor": 25813064
+          "valor": 30275793
         },
         {
           "categoria": "Gastos No Operacionales",
-          "valor": 1508328
+          "valor": 1650647
         }
       ],
       "ingresosDetalle": [
         {
           "rubro": "Cuotas De Sostenimiento",
           "ppto": null,
-          "ejecutado": 603867200,
+          "ejecutado": 663635720,
           "diferencia": null
         },
         {
           "rubro": "Intereses Mora",
           "ppto": null,
-          "ejecutado": 1390850,
+          "ejecutado": 1475487,
           "diferencia": null
         },
         {
           "rubro": "Intereses Financieros",
           "ppto": null,
-          "ejecutado": 2222226,
+          "ejecutado": 2416080,
           "diferencia": null
         },
         {
           "rubro": "Alquiler Salon Social",
           "ppto": null,
-          "ejecutado": 2610500,
+          "ejecutado": 2960500,
           "diferencia": null
         },
         {
           "rubro": "Publicidad",
           "ppto": null,
-          "ejecutado": 264000,
+          "ejecutado": 276000,
           "diferencia": null
         },
         {
@@ -468,13 +472,13 @@
         {
           "rubro": "Descuento Pronto Pago",
           "ppto": null,
-          "ejecutado": 5052945,
+          "ejecutado": 5590168,
           "diferencia": null
         },
         {
           "rubro": "Reciclaje",
           "ppto": null,
-          "ejecutado": 3402530,
+          "ejecutado": 3635810,
           "diferencia": null
         },
         {
@@ -497,7 +501,8 @@
             "JULIO",
             "AGOSTO",
             "SEPTIEMBRE",
-            "OCTUBRE"
+            "OCTUBRE",
+            "NOVIEMBRE"
           ],
           "valores": [
             1442396,
@@ -509,7 +514,8 @@
             1728000,
             1313430,
             1465196,
-            403413
+            403413,
+            505902
           ]
         },
         {
@@ -524,7 +530,8 @@
             "JULIO",
             "AGOSTO",
             "SEPTIEMBRE",
-            "OCTUBRE"
+            "OCTUBRE",
+            "NOVIEMBRE"
           ],
           "valores": [
             5366445,
@@ -536,7 +543,8 @@
             4520423,
             4947811,
             4782493,
-            4025196
+            4025196,
+            4698715
           ]
         }
       ]
@@ -5842,6 +5850,476 @@
           ]
         }
       ]
+    },
+    {
+      "unidad": "Sao Bento",
+      "archivo": "EEFF-SAO BENTO-2026.xlsx",
+      "anio": 2026,
+      "mes": "NOVIEMBRE",
+      "kpis": {
+        "efectivo": 70557719,
+        "cartera": null,
+        "excedenteAcumulado": 28073565,
+        "excedenteMes": 7343363,
+        "gastoPromedioMensual": 90436681.18181819
+      },
+      "presupuesto": {
+        "ingresos": {
+          "ppto": 1006622793,
+          "ejecutado": 1022877058
+        },
+        "gastos": {
+          "ppto": 1006622793,
+          "ejecutado": 994803493
+        }
+      },
+      "mensual": {
+        "meses": [
+          "ENERO",
+          "FEBRERO",
+          "MARZO",
+          "ABRIL",
+          "MAYO",
+          "JUNIO",
+          "JULIO",
+          "AGOSTO",
+          "SEPTIEMBRE",
+          "OCTUBRE",
+          "NOVIEMBRE"
+        ],
+        "ingresos": [
+          82309369,
+          82665325,
+          115769696,
+          92292003,
+          92215469,
+          92787812,
+          92616287,
+          92376243,
+          92524650,
+          94228879,
+          93091325
+        ],
+        "gastos": [
+          83156457,
+          96705985,
+          86427660,
+          86335816,
+          90154644,
+          90734723,
+          89657972,
+          95536658,
+          93393068,
+          96952548,
+          85747962
+        ],
+        "excedenteMes": [
+          -847088,
+          -14040660,
+          29342036,
+          5956187,
+          2060825,
+          2053089,
+          2958315,
+          -3160415,
+          -868418,
+          -2723669,
+          7343363
+        ]
+      },
+      "morosos": [],
+      "desviaciones": [
+        {
+          "rubro": "Vigilancia",
+          "ppto": 304681047,
+          "pptoAnual": 332379324,
+          "ejecutado": 303776098,
+          "diferencia": -904949
+        },
+        {
+          "rubro": "Aseo",
+          "ppto": 166859924,
+          "pptoAnual": 182029008,
+          "ejecutado": 169597691,
+          "diferencia": 2737767
+        },
+        {
+          "rubro": "Bonificaciones",
+          "ppto": 2158057,
+          "pptoAnual": 2354244,
+          "ejecutado": 0,
+          "diferencia": -2158057
+        },
+        {
+          "rubro": "Administración",
+          "ppto": 71711431,
+          "pptoAnual": 78230652,
+          "ejecutado": 71653911,
+          "diferencia": -57520
+        },
+        {
+          "rubro": "Rev Fiscal",
+          "ppto": 9116800,
+          "pptoAnual": 9945600,
+          "ejecutado": 9116000,
+          "diferencia": -800
+        },
+        {
+          "rubro": "Contabilidad",
+          "ppto": 15065072,
+          "pptoAnual": 16434624,
+          "ejecutado": 15065072,
+          "diferencia": 0
+        },
+        {
+          "rubro": "Informacion Exogena",
+          "ppto": 498498,
+          "pptoAnual": 543816,
+          "ejecutado": 543818,
+          "diferencia": 45320
+        },
+        {
+          "rubro": "Facturación",
+          "ppto": 4169198,
+          "pptoAnual": 4548216,
+          "ejecutado": 4169198,
+          "diferencia": 0
+        },
+        {
+          "rubro": "Poliza Seguros",
+          "ppto": 25006036,
+          "pptoAnual": 27279312,
+          "ejecutado": 25324612,
+          "diferencia": 318576
+        },
+        {
+          "rubro": "Acueducto",
+          "ppto": 2375615,
+          "pptoAnual": 2591580,
+          "ejecutado": 1874237,
+          "diferencia": -501378
+        },
+        {
+          "rubro": "Energia Eléctrica",
+          "ppto": 119907898,
+          "pptoAnual": 130808616,
+          "ejecutado": 105055939,
+          "diferencia": -14851959
+        },
+        {
+          "rubro": "Tasa De Seguridad",
+          "ppto": 8174705,
+          "pptoAnual": 8917860,
+          "ejecutado": 6534828,
+          "diferencia": -1639877
+        },
+        {
+          "rubro": "Teléfono",
+          "ppto": 1756920,
+          "pptoAnual": 1916640,
+          "ejecutado": 1743185,
+          "diferencia": -13735
+        },
+        {
+          "rubro": "Mantenimiento Zonas Comunes",
+          "ppto": 46483503,
+          "pptoAnual": 50709276,
+          "ejecutado": 55190553,
+          "diferencia": 8707050
+        },
+        {
+          "rubro": "Mtto Zonas Verdes",
+          "ppto": 10742853,
+          "pptoAnual": 11719476,
+          "ejecutado": 9766230,
+          "diferencia": -976623
+        },
+        {
+          "rubro": "Varios Jardin Y Poda Arboles",
+          "ppto": 3848691,
+          "pptoAnual": 4198572,
+          "ejecutado": 3860000,
+          "diferencia": 11309
+        },
+        {
+          "rubro": "Análisis De Agua",
+          "ppto": 2107446,
+          "pptoAnual": 2299032,
+          "ejecutado": 2287737,
+          "diferencia": 180291
+        },
+        {
+          "rubro": "Mantenimiento Piscina",
+          "ppto": 6587757,
+          "pptoAnual": 7186644,
+          "ejecutado": 6632571,
+          "diferencia": 44814
+        },
+        {
+          "rubro": "Mantenimiento Jacuzzi",
+          "ppto": 916663,
+          "pptoAnual": 999996,
+          "ejecutado": 1843603,
+          "diferencia": 926940
+        },
+        {
+          "rubro": "Mtto Motobombas",
+          "ppto": 6765979,
+          "pptoAnual": 7381068,
+          "ejecutado": 11596801,
+          "diferencia": 4830822
+        },
+        {
+          "rubro": "Mantenimiento Tanques ( Lavada)",
+          "ppto": 3788840,
+          "pptoAnual": 4133280,
+          "ejecutado": 270000,
+          "diferencia": -3518840
+        },
+        {
+          "rubro": "Mantenimiento Ascensores",
+          "ppto": 109850081,
+          "pptoAnual": 119836452,
+          "ejecutado": 108053898,
+          "diferencia": -1796183
+        },
+        {
+          "rubro": "Repuesto Ascensor",
+          "ppto": 916663,
+          "pptoAnual": 999996,
+          "ejecutado": 339795,
+          "diferencia": -576868
+        },
+        {
+          "rubro": "Recarga Extintores",
+          "ppto": 1312476,
+          "pptoAnual": 1431792,
+          "ejecutado": 1398012,
+          "diferencia": 85536
+        },
+        {
+          "rubro": "Mantenimiento Gimnasio",
+          "ppto": 3620089,
+          "pptoAnual": 3949188,
+          "ejecutado": 2420460,
+          "diferencia": -1199629
+        },
+        {
+          "rubro": "Mtto Eléctrico E Insumos",
+          "ppto": 2628109,
+          "pptoAnual": 2867028,
+          "ejecutado": 2587200,
+          "diferencia": -40909
+        },
+        {
+          "rubro": "Mantenimiento Sistema Emergencia",
+          "ppto": 2291663,
+          "pptoAnual": 2499996,
+          "ejecutado": 0,
+          "diferencia": -2291663
+        },
+        {
+          "rubro": "Mantenimiento Puertas",
+          "ppto": 1753422,
+          "pptoAnual": 1912824,
+          "ejecutado": 1178100,
+          "diferencia": -575322
+        },
+        {
+          "rubro": "Mantenimiento Puerta Vehicular",
+          "ppto": 3887389,
+          "pptoAnual": 4240788,
+          "ejecutado": 3355000,
+          "diferencia": -532389
+        },
+        {
+          "rubro": "Fumigación",
+          "ppto": 3334771,
+          "pptoAnual": 3637932,
+          "ejecutado": 3550500,
+          "diferencia": 215729
+        },
+        {
+          "rubro": "Mantenimiento Cctv",
+          "ppto": 2480797,
+          "pptoAnual": 2706324,
+          "ejecutado": 3519000,
+          "diferencia": 1038203
+        },
+        {
+          "rubro": "Mtto Ducto/Shut Basuras",
+          "ppto": 2704955,
+          "pptoAnual": 2950860,
+          "ejecutado": 1080500,
+          "diferencia": -1624455
+        },
+        {
+          "rubro": "Dotacion Edificio",
+          "ppto": 6245536,
+          "pptoAnual": 6813312,
+          "ejecutado": 10100229,
+          "diferencia": 3854693
+        },
+        {
+          "rubro": "Elementos De Aseo Y Cafetería",
+          "ppto": 9653512,
+          "pptoAnual": 10531104,
+          "ejecutado": 11182988,
+          "diferencia": 1529476
+        },
+        {
+          "rubro": "Papelería Y Fotocopias",
+          "ppto": 1459667,
+          "pptoAnual": 1592364,
+          "ejecutado": 1429800,
+          "diferencia": -29867
+        },
+        {
+          "rubro": "Celebraciones Y Eventos",
+          "ppto": 4583337,
+          "pptoAnual": 5000004,
+          "ejecutado": 258500,
+          "diferencia": -4324837
+        },
+        {
+          "rubro": "Fiesta Niños, Halloween",
+          "ppto": 4583337,
+          "pptoAnual": 5000004,
+          "ejecutado": 4825660,
+          "diferencia": 242323
+        },
+        {
+          "rubro": "Gastos Asamblea",
+          "ppto": 1504283,
+          "pptoAnual": 1641036,
+          "ejecutado": 1466500,
+          "diferencia": -37783
+        },
+        {
+          "rubro": "Ley Ssgt",
+          "ppto": 993278,
+          "pptoAnual": 1083576,
+          "ejecutado": 0,
+          "diferencia": -993278
+        },
+        {
+          "rubro": "Gastos Bancarios",
+          "ppto": 4277064,
+          "pptoAnual": 4665888,
+          "ejecutado": 3818412,
+          "diferencia": -458652
+        },
+        {
+          "rubro": "Reserva Ley 675",
+          "ppto": 10066232,
+          "pptoAnual": 10981344,
+          "ejecutado": 10066232,
+          "diferencia": 0
+        },
+        {
+          "rubro": "Prov Reserva Fachada",
+          "ppto": 15533595,
+          "pptoAnual": 16945740,
+          "ejecutado": 15533595,
+          "diferencia": 0
+        },
+        {
+          "rubro": "Gastos Legales Y Notariales",
+          "ppto": 69509,
+          "pptoAnual": 75828,
+          "ejecutado": 10000,
+          "diferencia": -59509
+        },
+        {
+          "rubro": "Correspondencia",
+          "ppto": 150095,
+          "pptoAnual": 163740,
+          "ejecutado": 108600,
+          "diferencia": -41495
+        },
+        {
+          "rubro": "Gastos Imprevistos",
+          "ppto": 0,
+          "pptoAnual": 0,
+          "ejecutado": 2618428,
+          "diferencia": 2618428
+        }
+      ],
+      "composicion": [
+        {
+          "categoria": "Gastos De Personal",
+          "valor": 473373789
+        },
+        {
+          "categoria": "Gastos Administrativos",
+          "valor": 100547999
+        },
+        {
+          "categoria": "Seguro",
+          "valor": 25324612
+        },
+        {
+          "categoria": "Servicios Publicos",
+          "valor": 115208189
+        },
+        {
+          "categoria": "Mantenimientos Y Reparaciones",
+          "valor": 218929960
+        },
+        {
+          "categoria": "Otros Gastos Diversos",
+          "valor": 57600532
+        },
+        {
+          "categoria": "Gastos No Operacionales",
+          "valor": 3818412
+        }
+      ],
+      "ingresosDetalle": [
+        {
+          "rubro": "Cuotas De Sostenimiento",
+          "ppto": null,
+          "ejecutado": 1006655200,
+          "diferencia": null
+        },
+        {
+          "rubro": "Intereses De Mora",
+          "ppto": null,
+          "ejecutado": 4151691,
+          "diferencia": null
+        },
+        {
+          "rubro": "Intereses Financieros",
+          "ppto": null,
+          "ejecutado": 2952385,
+          "diferencia": null
+        },
+        {
+          "rubro": "Reclamacion Cia Seguros",
+          "ppto": null,
+          "ejecutado": 249095,
+          "diferencia": null
+        },
+        {
+          "rubro": "Sancion Mal Uso Estac Z.comun",
+          "ppto": null,
+          "ejecutado": 3120000,
+          "diferencia": null
+        },
+        {
+          "rubro": "Descuentos Comerciales",
+          "ppto": null,
+          "ejecutado": 4629526,
+          "diferencia": null
+        },
+        {
+          "rubro": "Aprovechamientos",
+          "ppto": null,
+          "ejecutado": 1119161,
+          "diferencia": null
+        }
+      ],
+      "servicios": []
     }
   ]
 }
