@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T10:29:25.780Z",
+  "actualizado": "2026-12-28T21:03:24.531Z",
   "total": 693,
   "datos": [
     {
@@ -21,23 +21,6 @@
     },
     {
       "ID_Registro": 2,
-      "ID_Tarea": "c4Zuy3GjIkCwdp6IMqBOCGUABgMp",
-      "Titulo_Tarea": "Reparación ducto shut torre 1",
-      "Descripcion": "",
-      "Asignado_Nombre": "Ignacio Rojas",
-      "Asignado_email": "mantenimiento@escalarsas.com",
-      "Fecha_Creacion": "2026-12-22",
-      "Fecha_vencimiento": "2026-12-29",
-      "Prioridad": "Media",
-      "Bucket": "Atalanta",
-      "Estado": "In progress",
-      "Completada": "",
-      "Dias para vencer": 1,
-      "Semaforo": "Próxima a vencer",
-      "Canal_teams": ""
-    },
-    {
-      "ID_Registro": 3,
       "ID_Tarea": "sukv3Jedv0irNxfiJhaJumUAE9s_",
       "Titulo_Tarea": "Revisar cotizaciones coopevian",
       "Descripcion": "",
@@ -54,7 +37,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 4,
+      "ID_Registro": 3,
       "ID_Tarea": "cDdUGrYSkUufWcb4esMePWUAEvc4",
       "Titulo_Tarea": "Revisar Liquidación sismo",
       "Descripcion": "",
@@ -71,7 +54,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 5,
+      "ID_Registro": 4,
       "ID_Tarea": "RV-HO7P3UE6WBnnOqBKHSmUAO5fI",
       "Titulo_Tarea": "Revisar resane en punto fijo",
       "Descripcion": "",
@@ -88,7 +71,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 6,
+      "ID_Registro": 5,
       "ID_Tarea": "FFmeU5VgtkOWyylfSXGgnWUAE4fy",
       "Titulo_Tarea": "Revisar el contrato de intervencion de fachada, por varias novedades presentadas",
       "Descripcion": "",
@@ -105,7 +88,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 7,
+      "ID_Registro": 6,
       "ID_Tarea": "TfT1H6nUF0KNGxfyJMkEOWUAODQc",
       "Titulo_Tarea": "Instalar Chapa para la puerta de Gimnasio #2",
       "Descripcion": "",
@@ -122,7 +105,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 8,
+      "ID_Registro": 7,
       "ID_Tarea": "hnqRPei_ZE2gLe2QF1OWE2UABZBC",
       "Titulo_Tarea": "Intervencion de filtracion en el domo de la terraza esto por filtracion",
       "Descripcion": "",
@@ -139,7 +122,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 9,
+      "ID_Registro": 8,
       "ID_Tarea": "yF_Bzr93ikKHuMFlpbGBvWUANkSR",
       "Titulo_Tarea": "Cotizar intervencion de limpieza en puntos fijos trabajos en alturas",
       "Descripcion": "",
@@ -156,7 +139,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 10,
+      "ID_Registro": 9,
       "ID_Tarea": "Y9GDios2vEaFevLg67ml_2UALco2",
       "Titulo_Tarea": "Cotizar multifuncional del gimnasio",
       "Descripcion": "",
@@ -173,7 +156,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 11,
+      "ID_Registro": 10,
       "ID_Tarea": "IU5sUOBgDUGlCtRnKNHs2WUAM8Vx",
       "Titulo_Tarea": "Informar a EPM por novedad de fractura de poste de la luz contiguo a la copropiedad",
       "Descripcion": "",
@@ -190,7 +173,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 12,
+      "ID_Registro": 11,
       "ID_Tarea": "Oenh9L2a402ppAFqBOjhuWUAK2If",
       "Titulo_Tarea": "Intervenir problenas de fachada en los aptos 402 y 1610",
       "Descripcion": "",
@@ -207,7 +190,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 13,
+      "ID_Registro": 12,
       "ID_Tarea": "ONhvEbmiMUikwSfxXsuhzGUALFgL",
       "Titulo_Tarea": "Cotizar bandeja pq 504",
       "Descripcion": "",
@@ -224,7 +207,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 14,
+      "ID_Registro": 13,
       "ID_Tarea": "KftNmV86oUKlnUVm2XkMrmUAON63",
       "Titulo_Tarea": "cotizar mmtopuerta vehicuakr madera",
       "Descripcion": "",
@@ -241,7 +224,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 15,
+      "ID_Registro": 14,
       "ID_Tarea": "I9pMZ_Jp-U-nMWlwmZ9mrGUAPkUP",
       "Titulo_Tarea": "Analizar la posibilidad de ajustar las tuberias",
       "Descripcion": "",
@@ -258,7 +241,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 16,
+      "ID_Registro": 15,
       "ID_Tarea": "urC3iYDKmkqE9GUOllE4WmUANMYq",
       "Titulo_Tarea": "Manejo de mascotas realizar campaña",
       "Descripcion": "",
@@ -275,7 +258,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 17,
+      "ID_Registro": 16,
       "ID_Tarea": "PW6lBO6bakaPOhzO4lRpMmUAMYZe",
       "Titulo_Tarea": "Cambiar sombrilla de la plazoleta",
       "Descripcion": "",
@@ -292,7 +275,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 18,
+      "ID_Registro": 17,
       "ID_Tarea": "zJ0zMZ983EakjFKrDopXhmUADr3V",
       "Titulo_Tarea": "remitir la información solicitada q requiere la constructora para configuracion de la segunda porteria",
       "Descripcion": "",
@@ -309,7 +292,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 19,
+      "ID_Registro": 18,
       "ID_Tarea": "rB9j6h9MO0WDqzvMBTzQ4WUALnFX",
       "Titulo_Tarea": "cotizaciones para mmto subestacion y las adcionales q se acordqaron en el consejo del 17 de nov",
       "Descripcion": "",
@@ -326,7 +309,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 20,
+      "ID_Registro": 19,
       "ID_Tarea": "_TcjPCreaUiQA2CJmMt_W2UAJ-MB",
       "Titulo_Tarea": "Actualizar/coregir  la Info de la reclacion de las puertas de Oz",
       "Descripcion": "",
@@ -343,24 +326,24 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 21,
+      "ID_Registro": 20,
       "ID_Tarea": "Ety1wYvkMEGbPSyp9gzgH2UABSZp",
       "Titulo_Tarea": "Intervenir filtracion al ingreso de la unidad zona de porteria",
       "Descripcion": "",
       "Asignado_Nombre": "Andres Ramirez",
       "Asignado_email": "coordinador@escalarsas.com",
       "Fecha_Creacion": "2026-11-10",
-      "Fecha_vencimiento": "2026-12-23",
+      "Fecha_vencimiento": "2027-01-08",
       "Prioridad": "Media",
       "Bucket": "Atalanta",
       "Estado": "In progress",
       "Completada": "",
-      "Dias para vencer": -5,
-      "Semaforo": "Vencida",
+      "Dias para vencer": 11,
+      "Semaforo": "En tiempo",
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 22,
+      "ID_Registro": 21,
       "ID_Tarea": "x4fzRoo2jEaEzqbYdPYh9mUAG9bn",
       "Titulo_Tarea": "Mirar La viabilidad de pintar el gimnasio",
       "Descripcion": "",
@@ -377,7 +360,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 23,
+      "ID_Registro": 22,
       "ID_Tarea": "AQaWdB9PqESOTPh43ANN-mUAFj6T",
       "Titulo_Tarea": "Revisar posibilidad de retitrar hojas de las palmeras",
       "Descripcion": "",
@@ -394,7 +377,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 24,
+      "ID_Registro": 23,
       "ID_Tarea": "ZxElhYCtnkm4BtiODjepL2UADJwj",
       "Titulo_Tarea": "Revisar filtracion en la fachada del apartamento 402  torre 1",
       "Descripcion": "",
@@ -411,7 +394,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 25,
+      "ID_Registro": 24,
       "ID_Tarea": "6T8zBV9TLkqueLxl2rjpYmUAE95r",
       "Titulo_Tarea": "Sello rampa vehicular sotano por humedad CU",
       "Descripcion": "",
@@ -428,7 +411,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 26,
+      "ID_Registro": 25,
       "ID_Tarea": "qPxTI2koZk6dH1SYYC1CyGUACKKm",
       "Titulo_Tarea": "Instalar sello entre la rampla y plazoleta por filtraciones",
       "Descripcion": "",
@@ -445,7 +428,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 27,
+      "ID_Registro": 26,
       "ID_Tarea": "PaNgjHwiREqRWBnWy47WfWUAIigI",
       "Titulo_Tarea": "cotizar mantenimiento Subestacion",
       "Descripcion": "Solicitar 1 diferente a la q Kinta presentara",
@@ -462,7 +445,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 28,
+      "ID_Registro": 27,
       "ID_Tarea": "eQbtPD-nPE6OQKiLPlOEI2UAKE_M",
       "Titulo_Tarea": "Revisión por garantía sello balcón  apto 1410 ",
       "Descripcion": "",
@@ -479,7 +462,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 29,
+      "ID_Registro": 28,
       "ID_Tarea": "h6lKWdjn6EWqxlGcWgp1FGUAAoF0",
       "Titulo_Tarea": "Responder correo a la agencia  frente al caso de la pergola",
       "Descripcion": "",
@@ -496,7 +479,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 30,
+      "ID_Registro": 29,
       "ID_Tarea": "-sIz4ANW4kWVZeZkzoJAjmUAOvDr",
       "Titulo_Tarea": "fisuras observadas en sectores de la losa de la terraza",
       "Descripcion": "esto se indico desde el consejo y no se si se hizo la revisión y posterior comunicación a colinge si aplica",
@@ -513,7 +496,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 31,
+      "ID_Registro": 30,
       "ID_Tarea": "a-F86TKSX0eo4W2zkfecD2UAF-nz",
       "Titulo_Tarea": "Revisar garantía balcón 1709",
       "Descripcion": "realizado",
@@ -530,7 +513,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 32,
+      "ID_Registro": 31,
       "ID_Tarea": "7KC_DPb2N0ySa0tC8gWE92UAHUJn",
       "Titulo_Tarea": "Intervenir humedad en el piso numero 8 zona comun",
       "Descripcion": "",
@@ -547,7 +530,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 33,
+      "ID_Registro": 32,
       "ID_Tarea": "DpiGoxTD9Eqd0vyD1a_OLmUAOwKB",
       "Titulo_Tarea": "Revisar agrietamiento en el jardin",
       "Descripcion": "",
@@ -564,7 +547,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 34,
+      "ID_Registro": 33,
       "ID_Tarea": "fuFAGcFUd0eO6r0u8-1dxmUABuY5",
       "Titulo_Tarea": "Reparar intervencion en la baldosa del ascensor",
       "Descripcion": "",
@@ -581,7 +564,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 35,
+      "ID_Registro": 34,
       "ID_Tarea": "KppPK9VV_EG4TCssCjYKAWUABmWG",
       "Titulo_Tarea": "Fijar el mueble de la porteria",
       "Descripcion": "",
@@ -598,7 +581,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 36,
+      "ID_Registro": 35,
       "ID_Tarea": "Khm0-oVLbkiYEfpnSLN5QmUAAehg",
       "Titulo_Tarea": "Iniciar reclamacion a Don Esteban novedades en terraza OZ",
       "Descripcion": "",
@@ -615,7 +598,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 37,
+      "ID_Registro": 36,
       "ID_Tarea": "AivVAlTT7EG1YglAZ51Ck2UANfNv",
       "Titulo_Tarea": "Diagnostico Porteria Remota",
       "Descripcion": "",
@@ -632,7 +615,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 38,
+      "ID_Registro": 37,
       "ID_Tarea": "9U7kwLHv00qDmLmB9vBTq2UAOFks",
       "Titulo_Tarea": "Actualizar cronograma mantenimientos",
       "Descripcion": "",
@@ -649,7 +632,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 39,
+      "ID_Registro": 38,
       "ID_Tarea": "x4e3Pp-B5kOEB6WV9F3iNGUADn0F",
       "Titulo_Tarea": "Cotizar Impermeabilizacion en escalas de ingreso a la terraza torre 2",
       "Descripcion": "",
@@ -666,7 +649,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 40,
+      "ID_Registro": 39,
       "ID_Tarea": "53h5ZCYATkarU8xJLZg6R2UAAUGR",
       "Titulo_Tarea": "Cotizar reparacion por filtracion en el parquedero 99040",
       "Descripcion": "",
@@ -683,7 +666,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 41,
+      "ID_Registro": 40,
       "ID_Tarea": "mWYC6g_NCkOsXXZoeOkA0WUAIYhS",
       "Titulo_Tarea": "Cotizar intervencion en el cuartos utiles # del apto 1102 y  parqueadero 66o",
       "Descripcion": "",
@@ -700,7 +683,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 42,
+      "ID_Registro": 41,
       "ID_Tarea": "5qYPZdBwr0CZBFCaZcQSHWUAMf6b",
       "Titulo_Tarea": "Chect list requitos cargadores",
       "Descripcion": "",
@@ -717,7 +700,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 43,
+      "ID_Registro": 42,
       "ID_Tarea": "u-1IhXINpEK3oyRDwk83p2UAInr8",
       "Titulo_Tarea": "Iniciar Instalacion De Pergola En La Porteria.",
       "Descripcion": "13/08/2026 Se inicia tramite ante la curaduria del Municipio de Sabaneta",
@@ -734,7 +717,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 44,
+      "ID_Registro": 43,
       "ID_Tarea": "BdGxFdRHiE-pnMOtopaXAGUAKM7y",
       "Titulo_Tarea": "Iniciar Instalacion de paneles solares y Pergola de Porteria",
       "Descripcion": "30/06/2026 Se autoriza por parte del consejo La Instalacion de los paneles solares por parte del proveedor Opus e instalacion de la pergola de porteria con el proveedor Raul Jaramillo.",
@@ -751,7 +734,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 45,
+      "ID_Registro": 44,
       "ID_Tarea": "NfE6hB9pX0am0zkTlkleKmUAJHd6",
       "Titulo_Tarea": "Revisar el cuarto util del apartamento 604 esto por filtracion presentada",
       "Descripcion": "",
@@ -768,7 +751,7 @@
       "Canal_teams": ""
     },
     {
-      "ID_Registro": 46,
+      "ID_Registro": 45,
       "ID_Tarea": "kbA_YG3j6kys5AK1dXQgMWUAOcKK",
       "Titulo_Tarea": "Intervencion por Filtracion en el parqueadero del apto 606 ",
       "Descripcion": "",
@@ -782,6 +765,23 @@
       "Completada": "",
       "Dias para vencer": -6,
       "Semaforo": "Vencida",
+      "Canal_teams": ""
+    },
+    {
+      "ID_Registro": 46,
+      "ID_Tarea": "c4Zuy3GjIkCwdp6IMqBOCGUABgMp",
+      "Titulo_Tarea": "Reparación ducto shut torre 1",
+      "Descripcion": "",
+      "Asignado_Nombre": "Ignacio Rojas",
+      "Asignado_email": "mantenimiento@escalarsas.com",
+      "Fecha_Creacion": "2026-12-22",
+      "Fecha_vencimiento": "2026-12-29",
+      "Prioridad": "Media",
+      "Bucket": "Atalanta",
+      "Estado": "Completed",
+      "Completada": "2026-12-28",
+      "Dias para vencer": 1,
+      "Semaforo": "Completada",
       "Canal_teams": ""
     },
     {
@@ -8557,7 +8557,7 @@
       "ID_Registro": 504,
       "ID_Tarea": "1ocIjBaIQkOaU79Uyt7w92UANIcA",
       "Titulo_Tarea": "Verificar Viabilidad De Instalar Antideslizante Adicional En El Ingreso De La Unidad.",
-      "Descripcion": "",
+      "Descripcion": "11/05/2026 Se presenta Accidente de trabajo con La Operaria de Limpieza, se evaluara instalar Antideslizante Adicional.\r\n\r\n03/06/2026 Se instala Antideslizante adicional, con el objetivo de mitigar el riesgo de caidas.",
       "Asignado_Nombre": "Andres Ramirez",
       "Asignado_email": "coordinador@escalarsas.com",
       "Fecha_Creacion": "2026-05-11",
@@ -8693,7 +8693,7 @@
       "ID_Registro": 512,
       "ID_Tarea": "rb66xdlJak2iFUouMUsUr2UAEBID",
       "Titulo_Tarea": "Cambio de valvula de tanque de RCI esto por fuga de ACPM",
-      "Descripcion": "",
+      "Descripcion": "20/05/2026 Se cambia valvula del tanque de la RCI ya que presento filtracion.",
       "Asignado_Nombre": "Andres Ramirez",
       "Asignado_email": "coordinador@escalarsas.com",
       "Fecha_Creacion": "2026-05-19",
@@ -8761,7 +8761,7 @@
       "ID_Registro": 516,
       "ID_Tarea": "o-RidHxvL02O-RlKa54wUmUAIf-F",
       "Titulo_Tarea": "Calculo de Valores para Cta de Cobro Constructora ",
-      "Descripcion": "",
+      "Descripcion": "Buenas tardes\r\n\r\nDoña Yuliana me dice don Sebastian que debo realizar cta de cobro por consumo extra de acueducto a la constructora me envian hoja con los consumos pero realmente no se sacar los valor\r\n\r\nUsted me ayuda por favor sacando los valores para poder proceder con la cuenta de cobro\r\n\r\nAdjunto informacion enviada por Raul\r\n\r\nGracias",
       "Asignado_Nombre": "Sebastian Berrio;Maria Isabel Zuleta",
       "Asignado_email": "direccion@escalarsas.com;asistenteuno@escalarsas.com",
       "Fecha_Creacion": "2026-04-23",
@@ -8778,7 +8778,7 @@
       "ID_Registro": 517,
       "ID_Tarea": "HiJOUrrfVUy-vvDxxA7bNWUABuxb",
       "Titulo_Tarea": "Revisar Intervencion por humedad en Jardinera Piso 2 ",
-      "Descripcion": "",
+      "Descripcion": "04/05/2026 Se autoriza retirar la tierra de la jardinera para poder verificar de donde exactamente viene la humedad.\r\n07/05/2026 Se reciben dos cotizaciones, a la espera de aprobacion por parte de Gerencia.\r\n21/05/2026 Se autoriza cotizacion y se interviene esta jardinera.",
       "Asignado_Nombre": "",
       "Asignado_email": "",
       "Fecha_Creacion": "2026-05-04",
@@ -8795,7 +8795,7 @@
       "ID_Registro": 518,
       "ID_Tarea": "vYh-OOo73ECsoMdLDKJT5mUADlIx",
       "Titulo_Tarea": "Revisar Filtracion En el parqueadero del apartamento 303 ",
-      "Descripcion": "",
+      "Descripcion": "27/04/2026 Se programa visita tecnica para el dia 28 de Abril, con el fin de evidenciar de donde proviene la filtracion y cotizar la intervencion.\r\n07/05/2026 Se recibe Cotizacion por parte del Proveedor a la espera de Autorizacion de Gerencia\r\n\r\n13/05/2026 Se autoriza esta intervencion y es ejecutada el dia 19/05/2026",
       "Asignado_Nombre": "Andres Ramirez",
       "Asignado_email": "coordinador@escalarsas.com",
       "Fecha_Creacion": "2026-04-27",
@@ -8812,7 +8812,7 @@
       "ID_Registro": 519,
       "ID_Tarea": "GfeLm0r8x0u9jG5oZMK-q2UAB3zz",
       "Titulo_Tarea": "hacer compartivas las cotizaciones de impebilizacion losa pp",
-      "Descripcion": "",
+      "Descripcion": "20/04/2026 Se encuentran las cotizaciones en Drophox con diferentes valores que van desde los $11.000.000 hasta $46.000.00016/05/2026 Se realiza comparativo de cotizaciones quedando al dia esta tarea.",
       "Asignado_Nombre": "Andres Ramirez",
       "Asignado_email": "coordinador@escalarsas.com",
       "Fecha_Creacion": "2026-03-06",
@@ -8846,7 +8846,7 @@
       "ID_Registro": 521,
       "ID_Tarea": "fHth-_iGoUCMOKaYQCpS3mUAEagf",
       "Titulo_Tarea": "Cambiar La Silla De Porteria Ya Que Se Encuentra En Mal Estado",
-      "Descripcion": "",
+      "Descripcion": "14/05/2026 Se entrega silla nueva en porteria.",
       "Asignado_Nombre": "Andres Ramirez",
       "Asignado_email": "coordinador@escalarsas.com",
       "Fecha_Creacion": "2026-05-14",
@@ -8863,7 +8863,7 @@
       "ID_Registro": 522,
       "ID_Tarea": "lOtLfAqNZk-qwpgh4TmGSWUAKCHh",
       "Titulo_Tarea": "Actualizar cotizaciones fachda sobe pleigo enviado ",
-      "Descripcion": "",
+      "Descripcion": "11/05/2026 Se actualizan cotizaciones segun solicitud.",
       "Asignado_Nombre": "Andres Ramirez",
       "Asignado_email": "coordinador@escalarsas.com",
       "Fecha_Creacion": "2026-05-06",
@@ -9016,7 +9016,7 @@
       "ID_Registro": 531,
       "ID_Tarea": "n5DRonIdF0qoEym6MvaIPWUAFA7F",
       "Titulo_Tarea": "Reparar Contenedor de basura con fibra de vidrio ya que se encuentra reventado en la base",
-      "Descripcion": "",
+      "Descripcion": "08/05/2026 Se realiza reparacion Del Contenedor.",
       "Asignado_Nombre": "Andres Ramirez",
       "Asignado_email": "coordinador@escalarsas.com",
       "Fecha_Creacion": "2026-05-07",
@@ -9033,7 +9033,7 @@
       "ID_Registro": 532,
       "ID_Tarea": "T_NWrcRi-EiwqFqeFwLygGUALePs",
       "Titulo_Tarea": "cotizaciones Porteria  virtual ",
-      "Descripcion": "",
+      "Descripcion": "20/04/2026 En el momento contamos con dos cotizaciones a la espera de entrega de la tercera cotizacion por parte de la empresa Clave Seguridad.\r\n\r\n06/05/2026 Se actualizan las cotizaciones y se ingresan al sistema Drophox.",
       "Asignado_Nombre": "Andres Ramirez",
       "Asignado_email": "coordinador@escalarsas.com",
       "Fecha_Creacion": "2026-04-13",
@@ -9050,7 +9050,7 @@
       "ID_Registro": 533,
       "ID_Tarea": "5Nem3uamtESOPx0ZrOJniWUAOyI_",
       "Titulo_Tarea": "Radicar siniestro",
-      "Descripcion": "",
+      "Descripcion": "Radicado sinietsro tajeta MECAP, pendiene  lo solicitado por la CIA",
       "Asignado_Nombre": "Sara Silva;Yuliana Echeverri",
       "Asignado_email": "asistentedos@escalarsas.com;gerencia@escalarsas.com",
       "Fecha_Creacion": "2026-03-13",
@@ -9067,7 +9067,7 @@
       "ID_Registro": 534,
       "ID_Tarea": "y-j-0kzlp0WjgZEGRn8FyGUAKRn9",
       "Titulo_Tarea": "Ubicar el numero 0 en el apartamento 304 ya que se despego",
-      "Descripcion": "",
+      "Descripcion": "04/05/2026 Se pega el numero del apto 304.",
       "Asignado_Nombre": "Andres Ramirez",
       "Asignado_email": "coordinador@escalarsas.com",
       "Fecha_Creacion": "2026-04-27",
@@ -9084,7 +9084,7 @@
       "ID_Registro": 535,
       "ID_Tarea": "9Ci3FZIQk0KCy1LMF1MoxmUALpAm",
       "Titulo_Tarea": "Determinar cobro o no multa Apto.1203 ( colilla de cigarrillo)",
-      "Descripcion": "",
+      "Descripcion": "Adjunto justificacion a imposicion de multa a propietario apto.1203 por el conato de incendio\r\n\r\nPor favor nos indica que respueta damos y si se procede o no a la facturacion de la multa de acuerdo a lo indicado por el propietario\r\n\r\n04/05/2026 En reunion realizada con el consejo se ratifica multa por incidente presentado.",
       "Asignado_Nombre": "Maria Isabel Zuleta;Yuliana Echeverri",
       "Asignado_email": "asistenteuno@escalarsas.com;gerencia@escalarsas.com",
       "Fecha_Creacion": "2026-04-14",
@@ -9101,7 +9101,7 @@
       "ID_Registro": 536,
       "ID_Tarea": "WMIoqnEiCU2zbbvnkMiBsGUAGHBE",
       "Titulo_Tarea": "Cotizar malla de seguridad cuartos medidores de gas.",
-      "Descripcion": "",
+      "Descripcion": "Se evidencia una condición insegura por falta de malla en el cuarto de los medidores de gas.",
       "Asignado_Nombre": "Andres Ramirez",
       "Asignado_email": "coordinador@escalarsas.com",
       "Fecha_Creacion": "2026-03-06",
@@ -9118,7 +9118,7 @@
       "ID_Registro": 537,
       "ID_Tarea": "-GJQsQTqAU2IojH5uyPsYWUAB3GQ",
       "Titulo_Tarea": "Brindar respuesta sobre diseño de Pergola en el apto 103",
-      "Descripcion": "",
+      "Descripcion": "06/04/2026 Se realiza inspección técnica en sitio para verificar el diseño de la pérgola, desde la administración se da luz verde para el inicio de esta obra.13/04/2026 Se iniciara la instalación de esta Pérgola, según información del proveedor.",
       "Asignado_Nombre": "Andres Ramirez",
       "Asignado_email": "coordinador@escalarsas.com",
       "Fecha_Creacion": "2026-03-19",
@@ -9152,7 +9152,7 @@
       "ID_Registro": 539,
       "ID_Tarea": "BcsTR4NdzkyKvaGH8safjWUAB46w",
       "Titulo_Tarea": "Intervenir Ingreso al Parqueadero PP ya que se evidencia deterioro en el concreto.",
-      "Descripcion": "",
+      "Descripcion": "31/03/2026 Se programa esta reparación a partir del dia 6 de Abril, según información del proveedor.06/04/2026 Se inicia intervención del Casetón.\r\n28/04/2026 Finaliza Obra En el Casetón.",
       "Asignado_Nombre": "Andres Ramirez",
       "Asignado_email": "coordinador@escalarsas.com",
       "Fecha_Creacion": "2026-03-17",
@@ -9169,7 +9169,7 @@
       "ID_Registro": 540,
       "ID_Tarea": "phPaveQZ5ka5P-xnwXvjxGUAMsgt",
       "Titulo_Tarea": "Arreglo aro baloncesto ",
-      "Descripcion": "",
+      "Descripcion": "20/04/2026 Se retira el aro y se debe cambiar por uno nuevo el señor Sebastian tiene conocimiento de este tema.",
       "Asignado_Nombre": "Sebastian Berrio;Andres Ramirez",
       "Asignado_email": "direccion@escalarsas.com;coordinador@escalarsas.com",
       "Fecha_Creacion": "2026-04-13",
@@ -9220,7 +9220,7 @@
       "ID_Registro": 543,
       "ID_Tarea": "LcW077mP20yuxNRGQJxj32UALG0D",
       "Titulo_Tarea": "Compra por dotacion del Gimnasio de Kit de pesas de 50 Kilogramos",
-      "Descripcion": "",
+      "Descripcion": "15/04/2025 Gerencia Aprueba la compra de este kit de pesas de 50 kilogramos para dotacion de Gimnasio.\r\n25/04/2026 Se Entrega el Kit De Pesas, Queda Ubicado En El Gimnasio.",
       "Asignado_Nombre": "Andres Ramirez",
       "Asignado_email": "coordinador@escalarsas.com",
       "Fecha_Creacion": "2026-04-15",
@@ -9271,7 +9271,7 @@
       "ID_Registro": 546,
       "ID_Tarea": "ZTE-DFBsj0ihs_4164Sxd2UAH5Gr",
       "Titulo_Tarea": "Intervenir filtración en fachada piso 19 torre 2",
-      "Descripcion": "",
+      "Descripcion": "22/04/2026 Se realiza intervencion de fachada , se realizara seguimiento a este caso.",
       "Asignado_Nombre": "Andres Ramirez",
       "Asignado_email": "coordinador@escalarsas.com",
       "Fecha_Creacion": "2026-04-14",
@@ -9305,7 +9305,7 @@
       "ID_Registro": 548,
       "ID_Tarea": "c2aaq_KOr0WS2uW_94nYYmUAG4A3",
       "Titulo_Tarea": "Enviar codificacoionaparatamentos para identificar pagos a Yuliana ",
-      "Descripcion": "",
+      "Descripcion": "Adjunto archivo suministrado por MOI con codificacion de aptos (anteponiendo al # de apto el # de torre)",
       "Asignado_Nombre": "Maria Isabel Zuleta",
       "Asignado_email": "asistenteuno@escalarsas.com",
       "Fecha_Creacion": "2026-04-13",
@@ -9339,7 +9339,7 @@
       "ID_Registro": 550,
       "ID_Tarea": "E3LeWbeT8kOetvppaCSGO2UACUS8",
       "Titulo_Tarea": "Rotular envases de insumos para cumplir con normatividad vigente.",
-      "Descripcion": "",
+      "Descripcion": "En recorrido por cuarto de insumos, se evidencia que los envases de productos no se encuentran rotulados.10/04/2026 Se inicia rotulación de envases de insumos químicos.",
       "Asignado_Nombre": "Andres Ramirez",
       "Asignado_email": "coordinador@escalarsas.com",
       "Fecha_Creacion": "2026-03-06",
@@ -9356,7 +9356,7 @@
       "ID_Registro": 551,
       "ID_Tarea": "6eExa6V0G0mEx1mzas7YNWUADR_r",
       "Titulo_Tarea": "Brigada de limpieza de rejillas desagüe en terraza",
-      "Descripcion": "",
+      "Descripcion": "Se evidencian las rejillas con basura.",
       "Asignado_Nombre": "Andres Ramirez",
       "Asignado_email": "coordinador@escalarsas.com",
       "Fecha_Creacion": "2026-03-06",
@@ -9407,7 +9407,7 @@
       "ID_Registro": 554,
       "ID_Tarea": "L96bZI48dUKdJgG_JzOhpGUAJF4t",
       "Titulo_Tarea": "Reviar bancolombia",
-      "Descripcion": "",
+      "Descripcion": "Maria me puedes envoar al correo como esta actualmente la identifiacion de los apartamentos\r\n\r\n13/04/2026  Se envia adjunto archivo con la codificacion por apto se antepone al # de apto el # de torre",
       "Asignado_Nombre": "Maria Isabel Zuleta;Yuliana Echeverri",
       "Asignado_email": "asistenteuno@escalarsas.com;gerencia@escalarsas.com",
       "Fecha_Creacion": "2026-03-06",
@@ -9509,7 +9509,7 @@
       "ID_Registro": 560,
       "ID_Tarea": "bAsaEUUC_UegU3Z1LgQfnmUAJI-p",
       "Titulo_Tarea": "Pendientes a realizar en oz",
-      "Descripcion": "",
+      "Descripcion": "validemos si esto con la obra de porteria no se soluciona",
       "Asignado_Nombre": "Andres Ramirez;Yuliana Echeverri",
       "Asignado_email": "coordinador@escalarsas.com;gerencia@escalarsas.com",
       "Fecha_Creacion": "2026-02-02",
@@ -9526,7 +9526,7 @@
       "ID_Registro": 561,
       "ID_Tarea": "Hw0prm5EvUCEyfrlSxdSv2UAJh9Q",
       "Titulo_Tarea": "Filtración en el baño de la  Oficina Cliente Meridiano.",
-      "Descripcion": "",
+      "Descripcion": "Se evidencia filtración en oficina del cliente Meridiano.\r\n\r\n19/03/2026 Según información de la gerente de la compañía esta intervención se realizara con el mantenimiento total de la fachada, se le notifica al cliente de esta situación.",
       "Asignado_Nombre": "Andres Ramirez",
       "Asignado_email": "coordinador@escalarsas.com",
       "Fecha_Creacion": "2026-03-13",
@@ -9594,7 +9594,7 @@
       "ID_Registro": 565,
       "ID_Tarea": "Qvex4Lke3kiQYgBZzFoaU2UAOOGw",
       "Titulo_Tarea": "Se requiere Fumigación por presencia de plaga en zona de los jardines.",
-      "Descripcion": "",
+      "Descripcion": "10/04/2026 Se realiza fumigacion por novedad presentada con plaga de gusanos en el jardin.",
       "Asignado_Nombre": "Andres Ramirez",
       "Asignado_email": "coordinador@escalarsas.com",
       "Fecha_Creacion": "2026-04-09",
@@ -9628,7 +9628,7 @@
       "ID_Registro": 567,
       "ID_Tarea": "iBq4SxYAqEWjTxFZIxZ3F2UAKRGb",
       "Titulo_Tarea": "Reclamación puerta",
-      "Descripcion": "",
+      "Descripcion": "No procede reclamacion",
       "Asignado_Nombre": "Maria Isabel Zuleta;Yuliana Echeverri",
       "Asignado_email": "asistenteuno@escalarsas.com;gerencia@escalarsas.com",
       "Fecha_Creacion": "2026-03-13",
@@ -9662,7 +9662,7 @@
       "ID_Registro": 569,
       "ID_Tarea": "moreC36Mz0iKO8c9j1WZZWUAIPfC",
       "Titulo_Tarea": "Notas Credito MOI ",
-      "Descripcion": "",
+      "Descripcion": "Coordinar con MOI las notas credito de las Facturas de servicios de ENERO y FEBRERO que se generaron en febrero.  Importante tener en cuenta que estas no se causaron para evitar generacion de impuesto",
       "Asignado_Nombre": "Yuliana Echeverri",
       "Asignado_email": "gerencia@escalarsas.com",
       "Fecha_Creacion": "2026-03-10",
@@ -9679,7 +9679,7 @@
       "ID_Registro": 570,
       "ID_Tarea": "eo1-sUavdkO4tnWWytvjuGUAKehK",
       "Titulo_Tarea": "Actualizar personerías ",
-      "Descripcion": "",
+      "Descripcion": "Gestionadas las de medellin- sabantea, pendiente  radicado.",
       "Asignado_Nombre": "Sara Silva;Yuliana Echeverri",
       "Asignado_email": "asistentedos@escalarsas.com;gerencia@escalarsas.com",
       "Fecha_Creacion": "2026-04-01",
